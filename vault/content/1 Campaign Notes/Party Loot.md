@@ -49,4 +49,13 @@
 47. scroll of cure moderate wounds
 48. piece of paper
 49. Cloak of resistance (on our Drow friend [[Tyvim Sorethin]])
-50.
+    \---------------[[2026-12-15|December 15]]--------------------
+50. 2 magical chainmail
+51. 2 magical battleaxes
+52. +1 chainmail
+53. +1 battleaxe
+54. 20 crossbow bolts
+55. masterwork light crossbow
+56. hammer
+57. \~~potion of enlarge person
+58. Chest: 1800GP
