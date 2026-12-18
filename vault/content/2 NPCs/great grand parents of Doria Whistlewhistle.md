@@ -5,7 +5,7 @@
 - She has drow guests/mercenaries
   - belonging to the company of mercenary warriors called the [[Blackthorn Blades]].
     - Captain of the Blackthorn Blades is [[Veyra Nightfang]].
-    - They were hired to fight cultists the [[ashen scale]], who worship [[Xhitigal, evil cruel wicked red dragon]].
+    - They were hired to fight cultists the [[Ashen Scale]], who worship [[Xhitigal, evil cruel wicked red dragon]].
     -
 
 Her grandfather is: ![[Thadius Quailwhistle]]

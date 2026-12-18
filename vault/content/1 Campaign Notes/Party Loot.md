@@ -59,3 +59,7 @@
 56. hammer
 57. \~~potion of enlarge person
 58. Chest: 1800GP
+    \----------------[[2026-12-18|December 18]]--------------------
+59. +1 Chainmail
+60. [[Cinder Fang]] +1 Ember Forged Rapier
+61. [[Whisper Fang]] +1

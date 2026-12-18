@@ -21,3 +21,6 @@ His magical staff [[The Starbreaker]] has gone missing. It has silver and mithri
 > Great magic may shake the heavens, but it is _wisdom_ that determines where the pieces fall.
 
 The [[Ebonstar Palace]] keeps shrinking, ostensibly because of the distance between either  [[The Starbreaker]] or [[Thadius Quailwhistle]] and the palace itself.
+
+> [!cite] Venrus Nightfangs dying monologue
+> ![[2 NPCs/Audio/recording-Track1-2026-12-16T02-39-18-764Z.mp3]]
